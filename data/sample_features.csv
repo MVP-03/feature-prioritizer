@@ -1,0 +1,9 @@
+feature,reach,impact,confidence,effort,notes
+Onboarding checklist,500,2,80,3,High intent from user interviews
+Bulk CSV export,200,1,90,1,Top support ticket theme
+Email digest,350,1,70,2,Requested by 3 enterprise accounts
+API rate limit dashboard,150,3,60,4,Needed for self-serve debugging
+Slack integration,800,2,50,5,High reach but uncertain usage
+Mobile app,1200,3,40,20,Big lift - deprioritized for now
+Dark mode,400,0.5,95,1,Easy win but low impact
+Two-factor auth,600,2,85,2,Security compliance requirement
